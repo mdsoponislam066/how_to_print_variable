@@ -1,0 +1,16 @@
+/* : Largest Number of 30,15 and 25;
+  
+  Md Sopon Islam*/
+void main() {
+  int a = 30;
+  int b = 25;
+  int c = 15;
+
+  if (a > b && a > c) {
+    print("a is the Largest number");
+  } else if (b > a && b > c) {
+    print(" b is the Largest number");
+  } else {
+    print(" c is the Largest number");
+  }
+}
